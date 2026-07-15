@@ -32,6 +32,8 @@ import json
 import re
 import sys
 
+import utils.transport
+import utils.session
 # Define validation rules as a list of (regex pattern, message) tuples
 _VALIDATION_RULES = [
     (
